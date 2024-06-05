@@ -26,3 +26,11 @@ Detailed registration instructions can be found in the Step by Step process.
 _**Attention**_
 > In OpsNow, you can register Azure subscriptions using a tenant key. If you manage subscriptions for different organizations but use the same tenant key for registration, you might register duplicate tenant keys. However, when attempting to register subscriptions with the same tenant key, previously registered subscriptions will appear in the list but cannot be selected or registered again
 
+### * GPC Projects
+To connect your GCP project, you will need the BigQuery table (optional) and key file. If you're unsure how to input this information, click on Step by Step to view a detailed connection guide and follow the instructions provided.
+
+_**Attention**_
+
+> To use cost-related menus, you must register the name of the BigQuery table containing the billing data for the desired project and the project to which the BigQuery table belongs. Once the BigQuery table is entered, you can register additional projects without re-entering the BigQuery table name, and data retrieval will remain functional.
+
+***
